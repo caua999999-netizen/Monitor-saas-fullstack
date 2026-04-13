@@ -1,0 +1,15 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Monitor {
+  id        String   @id @default(uuid())
+  url       String
+  status    String   @default("pendente")
+  createdAt DateTime @default(now())
+}

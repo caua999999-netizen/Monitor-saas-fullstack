@@ -1,0 +1,7 @@
+node_modules/
+.env
+dist/
+painel/node_modules/
+painel/dist/
+.prisma/
+generated/
